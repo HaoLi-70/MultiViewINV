@@ -1,0 +1,25 @@
+
+PHI ROI center (Stonyhurst): longitude=3.676904 deg, latitude=-10.400543 deg
+Center mu (cos heliocentric angle): PHI=0.701669, HMI=0.957108
+PHI observer (Stonyhurst): longitude=-38.133130 deg, latitude=6.592939 deg
+PHI +y angle counterclockwise from solar north: 4.689 deg
+HMI observer (Stonyhurst): longitude=0.007990 deg, latitude=5.961886 deg
+HMI Stokes +Q axis counterclockwise from solar north (+x): 90.013 deg
+Solar Orbiter radial velocity: 23.019 km/s
+
+PHI average observation time (DATE-AVG): 2024-10-13T09:30:37.899 UTC
+HMI nominal observation time (T_OBS): 2024-10-13T09:35:21.895 UTC
+PHI observation beg: 2024-10-13T09:29:56.107 UTC
+PHI observation end: 2024-10-13T09:31:19.691 UTC
+PHI observation duration: 83.584 s
+Sun-center light travel time: PHI=199.778 s, HMI=497.900 s
+Time difference after Sun-center light-travel correction (HMI - PHI): -14.126 s
+
+PHI-HMI angular separation at Sun center: 37.911971 deg
+Viewing-plane intersection line angle counterclockwise 
+   from PHI +y: 86.558014 deg
+Viewing-plane intersection angle counterclockwise 
+   from solar north (VPNORTH): 91.246830 deg
+
+HMI shift on PHI grid (dy, dx): -0.35, -0.25 pixels
+Feature correlation: 0.841 -> 0.844

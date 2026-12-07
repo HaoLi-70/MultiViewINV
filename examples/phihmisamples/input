@@ -1,0 +1,85 @@
+
+
+
+#run_mode = FORWARD
+
+# NONE, MAGNETIC, or ALL
+sample_output = MAGNETIC
+#sample_output = NONE
+
+
+# restrict the inversion to a rectangular pixel region.
+#sol_box = -1, -1, -1, -1
+sol_box = 120, 130, 120, 130
+
+
+field_frame_longitude = -38.13313
+field_frame_latitude = 6.592939
+field_frame_rotation = 91.246830
+
+#-----------------------------------------------------------------------
+# DREAM controls
+#-----------------------------------------------------------------------
+
+num_chains = 30
+#burnin_generations = 8000
+#sampling_generations = 3500
+
+burnin_generations = 10000
+sampling_generations = 5000
+
+max_sample_file_gb = 10
+
+#-----------------------------------------------------------------------
+# Shared target-local magnetic parameters [G]
+#-----------------------------------------------------------------------
+
+
+Bounds_By = -4000, 4000
+#Bounds_By = 0, 4000
+
+
+#-----------------------------------------------------------------------
+# Defaults applied to every view
+#-----------------------------------------------------------------------
+
+[view_defaults]
+
+
+lines = 6173.3433,  2.5
+
+Invert_Damp = No, 0.5
+
+Bounds_Beta = 0.5, 0.85
+
+
+[view 0]
+
+data_path = ../Data/20241013/phi_wsxy_20241013_0930.fits
+wavelength_path = ../Data/20241013/phi_wavelength_20241013_0930.fits
+
+observer_longitude = -38.13313
+observer_latitude = 6.592939
+stokes_rotation = 4.689
+
+noise_mode = INTENSITY3
+noise_level = 4e-3, 2e-3, 2e-3, 2e-3
+
+Bounds_Vlos = 5., 35.
+
+
+
+
+[view 1]
+
+data_path = ../Data/20241013/hmi_wsxy_20241013_0935.fits
+wavelength_path = ../Data/hmi_wavelength.fits
+
+observer_longitude = 0.00799
+observer_latitude = 5.961886
+stokes_rotation = 90.013
+
+noise_mode = INTENSITY3
+noise_level = 8e-3, 4e-3, 4e-3, 4e-3
+
+Bounds_Vlos = -15., 15.
